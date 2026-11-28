@@ -3,7 +3,7 @@
 # Hui Zhao (`@0xSynapse`)
 
 ### Systems & AI Researcher · Founder of [Heurion Research](https://heurion.org)
-**为临床医学与自治智能体构建可验证的系统底座 · The human link between users and builders**
+· The human link between users and builders**
 
 <p align="center">
   <a href="https://heurion.org"><img src="https://img.shields.io/badge/Heurion_Research-heurion.org-00FF93?style=flat-square&labelColor=06110D" alt="Heurion" /></a>
