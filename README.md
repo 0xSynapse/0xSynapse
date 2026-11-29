@@ -33,7 +33,7 @@ The human link between users and builders
 
 I am an independent **Systems & AI Researcher** and **Product Architect** based in Rotterdam, Netherlands, and the founder of [**Heurion Research (`heurion-org`)**](https://github.com/heurion-org). My work focuses on **contract-guarded clinical research intelligence**, **transactional & kernel-enforced agent OS runtimes**, and **always-on, zero-trust personal AI fortresses (FreeBSD 14 + Rust)**.
 
-- **Thesis**: *Models generate probabilities; science demands certainty. Bound to transactional state, intelligence becomes infrastructure.*（模型长于推理，科学始于确定。锚定契约内核，智能方成底座。）
+- **Thesis**: *Models generate probabilities; science demands certainty. Bound to transactional state, intelligence becomes infrastructure.*）
 - **Focus Areas**: Agent OS Runtimes (`Rust`, `CoW VFS`, `Seatbelt/Bubblewrap`, `MCP/A2A/AAP-1.0`) · Personal AI Fortresses & OOB Sovereignty (`HAL Core & HAL Key`, `FreeBSD 14`, `OpenZFS`, `Jails/Capsicum`, `PF`, `KVM`) · Clinical Research AI & Collaborative CRDT Engines (`TypeScript`, `ProseMirror/Yjs`, `Biostatistics`, `PHI Privacy`).
 - **Environment**: Linux, macOS (`Apple Silicon`), & FreeBSD 14 (`KVM`).
 
